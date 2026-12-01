@@ -1,0 +1,20 @@
+# ShopperStack – Bug Report
+
+## Bug Report Template
+
+| Field                     |                Details |
+|---|---|
+| Bug ID                    |                BUG_001 |
+| Bug Title                 |                To be updated |
+| Module                    |                To be updated    |
+| Test Case ID              |                To be updated |
+| Environment               |                Google Chrome |
+| Steps to Reproduce        |                To be updated |
+| Expected Result           |                To be updated |
+| Actual Result             |                To be updated |
+| Severity                  |                To be determined |
+| Priority                  |                To be determined |
+| Status                    |                Not Reported |
+
+## Note
+No defects have been confirmed yet. Actual bugs will be documented only after reproducing them.
