@@ -1,6 +1,6 @@
-# ShopperStack – Manual Testing Project
+# ShoppersStack – Manual Testing Project
 
-Manual Testing Project on the ShopperStack E-commerce Web Application.
+Manual Testing Project on the ShoppersStack E-commerce Web Application.
 
 ## Project Overview
 This project focuses on manual testing of an e-commerce application, covering Admin, Merchant and Shopper modules.
@@ -18,6 +18,10 @@ This project focuses on manual testing of an e-commerce application, covering Ad
 - Regression Testing
 - Retesting
 - Integration Testing
+## Modules Covered
+- Admin
+- Merchant
+- Shopper
 
 ## Tools Used
 - Jira – Defect Tracking
