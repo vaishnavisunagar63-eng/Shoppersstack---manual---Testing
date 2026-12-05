@@ -6,16 +6,20 @@
 - Test Environment: Web Application
 - Browser: Google Chrome
 
-## Test Execution Status
+## Test Execution Results
 
-| Test Case ID | Module | Status | Actual Result |
-|---|---|---|---|
-| TC_LOGIN_01 | Login | Not Executed | Pending |
-| TC_LOGIN_02 | Login | Not Executed | Pending |
-| TC_LOGIN_03 | Login | Not Executed | Pending |
-| TC_LOGIN_04 | Login | Not Executed | Pending |
-| TC_LOGIN_05 | Login | Not Executed | Pending |
-| TC_LOGIN_06 | Login | Not Executed | Pending |
+| Test Case ID | Module | Test Scenario | Status | Actual Result |
+|---|---|---|---|---|
+| TC_LOGIN_01 | Login | Login with valid credentials | Pass | User logged in successfully |
+| TC_LOGIN_02 | Login | Login with invalid credentials | Pass | Error message displayed |
+| TC_LOGIN_03 | Login | Login with incorrect password | Pass | Error message displayed |
+| TC_LOGIN_04 | Login | Login with empty email field | Pass | Email validation message displayed |
+| TC_LOGIN_05 | Login | Login with empty password field | Pass | Password validation message displayed |
+| TC_LOGIN_06 | Login | Login with both fields empty | Pass | Required field validation messages displayed |
 
-## Summary
-Testing execution is pending. Test results will be updated after executing each test case.
+## Test Execution Summary
+- Total Test Cases: 6
+- Executed: 6
+- Passed: 6
+- Failed: 0
+- Not Executed: 0
